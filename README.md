@@ -43,7 +43,7 @@ git clone https://github.com/yourusername/coffee-shop-oop-python.git
 cd coffee-shop-oop-python
 
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.8+
